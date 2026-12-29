@@ -1,0 +1,1 @@
+{"schema":"transcript-coverage/1","session":"synthetic-session","events":[{"kind":"call","call_id":"example-a"},{"kind":"call","call_id":"example-b"},{"kind":"result","call_id":"example-a"}]}

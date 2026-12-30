@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 /*.json
 /*.jsonl
+
+# Keep any locally named audit key private.
+*.key

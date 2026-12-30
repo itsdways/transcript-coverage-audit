@@ -1,0 +1,216 @@
+{
+  "schema": "transcript-promise/1",
+  "session": "synthetic-session",
+  "window": "synthetic-window",
+  "side": "source",
+  "coverage": {
+    "user_message": "complete",
+    "assistant_message": "complete",
+    "call": "complete",
+    "result": "complete",
+    "attachment": "complete"
+  },
+  "events": [
+    {
+      "kind": "user_message",
+      "id": "u1"
+    },
+    {
+      "kind": "assistant_message",
+      "id": "a1"
+    },
+    {
+      "kind": "call",
+      "id": "tool-1"
+    },
+    {
+      "kind": "result",
+      "id": "result-1",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-2"
+    },
+    {
+      "kind": "result",
+      "id": "result-2",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-3"
+    },
+    {
+      "kind": "result",
+      "id": "result-3",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-4"
+    },
+    {
+      "kind": "result",
+      "id": "result-4",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-5"
+    },
+    {
+      "kind": "result",
+      "id": "result-5",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-6"
+    },
+    {
+      "kind": "result",
+      "id": "result-6",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-7"
+    },
+    {
+      "kind": "result",
+      "id": "result-7",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-8"
+    },
+    {
+      "kind": "result",
+      "id": "result-8",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-9"
+    },
+    {
+      "kind": "result",
+      "id": "result-9",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-10"
+    },
+    {
+      "kind": "result",
+      "id": "result-10",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-11"
+    },
+    {
+      "kind": "result",
+      "id": "result-11",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-12"
+    },
+    {
+      "kind": "result",
+      "id": "result-12",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-13"
+    },
+    {
+      "kind": "result",
+      "id": "result-13",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-14"
+    },
+    {
+      "kind": "result",
+      "id": "result-14",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-15"
+    },
+    {
+      "kind": "result",
+      "id": "result-15",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-16"
+    },
+    {
+      "kind": "result",
+      "id": "result-16",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-17"
+    },
+    {
+      "kind": "result",
+      "id": "result-17",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-18"
+    },
+    {
+      "kind": "result",
+      "id": "result-18",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-19"
+    },
+    {
+      "kind": "result",
+      "id": "result-19",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-20"
+    },
+    {
+      "kind": "result",
+      "id": "result-20",
+      "status": "success"
+    },
+    {
+      "kind": "call",
+      "id": "tool-21"
+    },
+    {
+      "kind": "result",
+      "id": "result-21",
+      "status": "success"
+    },
+    {
+      "kind": "attachment",
+      "id": "attached-1"
+    }
+  ]
+}

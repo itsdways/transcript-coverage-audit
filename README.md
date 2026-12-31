@@ -152,4 +152,4 @@ The static package is also suitable for a free Hugging Face Static Space. Its
 README includes the metadata, `index.html` loads only local files, and CSP prohibits
 outbound connections. No API call or model is involved. The examples are synthetic;
 do not paste actual conversation content, credentials or keys into the page.
-No claim is made that a hosted Space has already been deployed.
+Try the deployed, free [Hugging Face Space](https://huggingface.co/spaces/itsdways/transcript-coverage-audit) with synthetic examples. It was verified in Chrome with eight missing results and an exact matching window.
